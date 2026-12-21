@@ -1,0 +1,60 @@
+EsDeBeLaDa SALÓN & JARDÍN DE EVENTOS - SITIO WEB (VERSIÓN 3, PROTOTIPO PARA REVISIÓN)
+
+1) LA FORMA MÁS FÁCIL DE VERLO
+   Abre "EsDeBeLaDa_pagina.html" con doble clic. Es el sitio completo en un solo archivo
+   (diseño, fotografías y funciones incluidos). Necesita internet para las letras de
+   Google, el mapa, el calendario y WhatsApp.
+
+   IMPORTANTE SI RECIBES UN ZIP: haz clic derecho en el ZIP -> "Extraer todo..." y abre
+   los archivos desde la carpeta extraída. Si abres un archivo directamente dentro del
+   ZIP, Windows copia solo ese archivo a una carpeta temporal y la página puede verse
+   sin diseño ni fotos.
+
+2) VERLO COMO PROYECTO (CARPETAS)
+   Dentro de la carpeta extraída, abre "index.html". Usa las carpetas css, js e img
+   (deben permanecer juntas, junto a index.html).
+
+3) DATOS QUE SE PUEDEN CAMBIAR (un solo archivo: js/config.js)
+   - WHATSAPP_NUMBER   WhatsApp oficial: 5615407428
+   - WHATSAPP_MESSAGE  Mensaje inicial sugerido
+   - CALENDAR_URL      Página de citas de Google Calendar
+   - ADDRESS           Dirección (se usa en el mapa incrustado)
+   - MAP_URL           Enlace de Google para el botón VER UBICACIÓN
+   Ábrelo con el Bloc de notas, cambia el texto entre comillas y guarda.
+   Si usas solo "EsDeBeLaDa_pagina.html", los mismos datos están al inicio del archivo:
+   búscalos con Ctrl+F escribiendo WHATSAPP_NUMBER.
+
+4) QUÉ HACEN LOS BOTONES
+   - AGENDA TU VISITA: abre en pestaña nueva la página oficial de citas de Google Calendar
+     (https://calendar.app.google/1pc5Ls8tubAcn8Xx5). Es el botón principal.
+   - CONTACTAR POR WHATSAPP: abre https://wa.me/525615407428 con un mensaje inicial.
+   - VER UBICACIÓN: abre en pestaña nueva el enlace de ubicación de Google (MAP_URL).
+   En celular, una barra fija inferior mantiene siempre visibles AGENDA TU VISITA y WhatsApp.
+
+5) CÓMO CAMBIAR UNA FOTO
+   Las fotografías están en la carpeta img (nombres claros: inst-* instalaciones, ev-*
+   eventos, dep-* departamento, paquetes/ portadas). Cada foto tiene dos tamaños (-sm y -lg).
+   Para reemplazar una, conserva el nombre y el formato .webp.
+   Nota: "EsDeBeLaDa_pagina.html" lleva las fotos incrustadas; si cambias fotos, hazlo en
+   el proyecto (carpetas) y pide regenerar el archivo único.
+
+6) PUBLICAR (CUANDO EL CLIENTE APRUEBE; NO SE PUBLICÓ NADA)
+   - Netlify: entra a app.netlify.com/drop y arrastra la carpeta extraída completa
+     (la que contiene index.html).
+   - Otras opciones: Cloudflare Pages, GitHub Pages, o subir por FTP/cPanel a "public_html".
+   Después, conecta el dominio desde el panel del servicio.
+
+7) PENDIENTES POR CONFIRMAR CON EL CLIENTE
+   - Capacidad del jardín y del salón (no se publica ninguna cifra).
+   - Contenido, precios e inclusiones de los seis paquetes (las tarjetas indican que los
+     detalles se consultan con el asesor o durante una visita agendada).
+   - Departamento: condiciones, capacidad y costos.
+   - Servicios adicionales: condiciones y costos.
+   - Logotipo oficial (hoy el sitio usa el nombre en texto).
+   - Redes sociales, si existen (no se agregaron).
+   - Confirmar si las fotos de bodas, bautizos y graduaciones están disponibles
+     (hoy no hay fotos que correspondan, por eso no hay esos filtros en la galería).
+
+ESTRUCTURA
+   index.html - EsDeBeLaDa_pagina.html (todo en uno) - css/styles.css - js/config.js - js/main.js
+   img/ (fotografías optimizadas) - img/paquetes/ (portadas de los seis paquetes)
